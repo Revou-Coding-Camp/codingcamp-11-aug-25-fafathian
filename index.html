@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Latihan Website - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-circle">RV</div>
+            </div>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#profile">Our Profile</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#message">Message Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Banner -->
+        <section id="home" class="hero container">
+            <div class="hero-content">
+                <h2 id="greeting">Hi <span id="userName">Pengunjung</span>, Welcome To Website</h2>
+                <p class="sub">Ini adalah website latihan pertama</p>
+            </div>
+
+            <!-- Banner gambar dari internet -->
+            <div class="banner-wrapper">
+                <img class="banner-image"
+                    src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?auto=format&fit=crop&w=460&q=100"
+                    alt="Banner menarik" />
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Our Headquarter / Profile -->
+        <section id="profile" class="container profile-section">
+            <h3>Our Headquarter</h3>
+            <div class="hq-grid">
+                <div class="hq-item">
+                    <div class="hq-circle" style="background-image: url('img/monas.jpg');" role="img"
+                        aria-label="Monumen Nasional, Jakarta"></div>
+                    <div class="hq-label">Jakarta</div>
+                </div>
+
+                <div class="hq-item">
+                    <div class="hq-circle" style="background-image: url('img/sate.jpg');" role="img"
+                        aria-label="Gedung Sate, Bandung"></div>
+                    <div class="hq-label">Bandung</div>
+                </div>
+
+                <div class="hq-item">
+                    <div class="hq-circle" style="background-image: url('img/sby.jpg');" role="img"
+                        aria-label="Monumen Surabaya"></div>
+                    <div class="hq-label">Surabaya</div>
+                </div>
+            </div>
+        </section>
+
+
+        <hr class="section-divider">
+
+        <!-- Message Us -->
+        <section id="message" class="container message-section">
+            <h3>Message Us</h3>
+            <div class="message-grid">
+                <form id="contactForm" class="contact-form" autocomplete="off">
+                    <label for="name">Nama</label>
+                    <input id="name" name="name" type="text" placeholder="Nama" required>
+
+                    <label for="dob">Tanggal Lahir</label>
+                    <input id="dob" name="dob" type="date" required>
+
+                    <fieldset class="gender-fieldset">
+                        <legend>Jenis Kelamin</legend>
+                        <label><input type="radio" name="gender" value="Laki-Laki" checked> Laki-Laki</label>
+                        <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+                    </fieldset>
+
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Pesan" required></textarea>
+
+                    <button type="submit" class="btn-submit">Submit</button>
+                </form>
+
+                <div class="result-panel" id="resultPanel" aria-live="polite">
+                    <div class="result-inner">
+                        <div class="current-time" id="currentTime">Current time: -</div>
+                        <div id="resultContent">
+                            <!-- hasil submit akan muncul di sini -->
+                            <p>Nama : -</p>
+                            <p>Tanggal Lahir : -</p>
+                            <p>Jenis Kelamin : -</p>
+                            <p>Pesan : -</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <small>Created By RevoU</small>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

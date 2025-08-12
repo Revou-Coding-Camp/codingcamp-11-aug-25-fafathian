@@ -1,0 +1,277 @@
+/* css/style.css */
+:root {
+    --container-width: 1100px;
+    --accent: #222;
+    --muted: #666;
+    --border: #111;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Inter, Arial, sans-serif
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 20px
+}
+
+/* Header */
+.site-header {
+    border-bottom: 2px solid var(--border)
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0
+}
+
+.logo-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #ffd800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700
+}
+
+.nav a {
+    margin-left: 16px;
+    text-decoration: none;
+    padding: 6px 12px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    color: #000;
+    font-size: 14px
+}
+
+.nav a:hover {
+    background: #eee
+}
+
+/* Hero / Banner */
+.hero {
+    padding: 40px 20px
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-bottom: 6px
+}
+
+.hero .sub {
+    color: var(--muted);
+    margin-bottom: 18px
+}
+
+.banner-placeholder {
+    height: 360px;
+    border: 1px solid #aaa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999
+}
+
+/* Divider */
+.section-divider {
+    border: none;
+    border-top: 2px solid #222;
+    margin: 30px 0
+}
+
+/* Headquarter section */
+.profile-section {
+    padding: 40px 16px;
+    border-top: 2px solid #ddd;
+    /* garis pembatas atas */
+    border-bottom: 2px solid #ddd;
+    /* garis pembatas bawah */
+    background: #fff;
+}
+
+.profile-section h3 {
+    margin: 0 0 22px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+}
+
+/* grid untuk 3 item */
+.hq-grid {
+    display: flex;
+    gap: 48px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* setiap item */
+.hq-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 160px;
+    /* ruang per item, fleksibel */
+}
+
+/* lingkaran gambar */
+.hq-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #f6f6f6;
+    /* fallback warna bila gambar gagal */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    border: 2px solid #bdbdbd;
+    /* garis tipis seperti contoh */
+    box-shadow: none;
+    transition: transform .18s ease, box-shadow .18s ease;
+    display: block;
+    margin-bottom: 10px;
+    /* kalau ingin area klik, bisa ditambah cursor:pointer; */
+}
+
+/* hover effect ringan */
+.hq-circle:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* label kecil di bawah lingkaran */
+.hq-label {
+    font-size: 13px;
+    color: #333;
+    text-align: center;
+    margin-top: 6px;
+}
+
+/* responsive: kecilkan ukuran circle di layar kecil */
+@media (max-width: 720px) {
+    .hq-grid {
+        gap: 28px;
+        justify-content: space-between;
+    }
+
+    .hq-item {
+        width: 30%;
+    }
+
+    .hq-circle {
+        width: 88px;
+        height: 88px;
+        border-width: 1.5px;
+    }
+
+    .profile-section {
+        padding: 28px 12px;
+    }
+}
+
+
+/* Message section */
+.message-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start
+}
+
+.contact-form label {
+    display: block;
+    margin: 8px 0 6px;
+    font-size: 14px
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="date"],
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px
+}
+
+.gender-fieldset {
+    border: none;
+    margin: 8px 0 12px
+}
+
+.gender-fieldset label {
+    margin-right: 12px
+}
+
+.btn-submit {
+    margin-top: 12px;
+    padding: 8px 12px;
+    border: 1px solid #999;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 4px
+}
+
+/* Result panel */
+.result-panel {
+    border: 1px solid #bbb;
+    padding: 12px;
+    background: #fafafa;
+    height: 100%
+}
+
+.result-inner .current-time {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px
+}
+
+.result-inner p {
+    font-size: 14px;
+    margin: 4px 0
+}
+
+/* Footer */
+.site-footer {
+    border-top: 2px solid #222;
+    padding: 12px 0;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 13px;
+    color: #333
+}
+
+/* Responsive */
+@media(max-width:900px) {
+    .container {
+        padding: 12px
+    }
+
+    .hq-grid {
+        gap: 18px
+    }
+
+    .message-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .banner-placeholder {
+        height: 200px
+    }
+
+    .nav {
+        display: none
+    }
+
+    /* simple mobile nav hide for demo; can be replaced with hamburger */
+    .header-inner {
+        justify-content: space-between
+    }
+}
